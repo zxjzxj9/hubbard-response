@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.so
+*.o
+.venv/
+.env
+.env.*
+data/
+weights/
+logs/
+paper/
+results/
+*.log
+.DS_Store
